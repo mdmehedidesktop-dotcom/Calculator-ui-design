@@ -10,7 +10,9 @@ class _MainScreenState extends State<MainScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Calculator"),centerTitle: true,),
+      appBar: AppBar(
+        backgroundColor: Color(0XFF000000),
+        title: Text("Calculator"),centerTitle: true,),
     );
   }
 }
