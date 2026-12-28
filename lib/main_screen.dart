@@ -12,7 +12,7 @@ class _MainScreenState extends State<MainScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: Color(0XFF000000),
-        title: Text("Calculator",style: TextStyle(color: Colors.white,fontSize: 24
+        title: Text("Calculator",style: TextStyle(color: Colors.white,fontSize: 25
         ),),centerTitle: true,),
     );
   }
