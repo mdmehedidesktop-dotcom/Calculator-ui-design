@@ -11,7 +11,13 @@ class _MainScreenState extends State<MainScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       drawer: Drawer(
-        child: Icon(Icons.settings),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Icon(Icons.settings)
+          ],
+
+        )
       ),
       appBar: AppBar(
         backgroundColor: Color(0XFF000000),
