@@ -10,7 +10,9 @@ class _MainScreenState extends State<MainScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      drawer: Drawer(),
+      drawer: Drawer(
+        child: Icon(Icons.settings),
+      ),
       appBar: AppBar(
         backgroundColor: Color(0XFF000000),
         title: Text("Calculator",style: TextStyle(color: Colors.white,fontSize: 25
