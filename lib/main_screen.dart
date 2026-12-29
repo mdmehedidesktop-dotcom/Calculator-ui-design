@@ -14,9 +14,12 @@ class _MainScreenState extends State<MainScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Icon(Icons.settings)
-          ],
+            ListTile(
+              leading: Icon(Icons.settings),
+              title: Text("Settings"),
+            )
 
+          ],
         )
       ),
       appBar: AppBar(
