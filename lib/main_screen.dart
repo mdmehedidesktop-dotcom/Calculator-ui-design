@@ -19,7 +19,7 @@ class _MainScreenState extends State<MainScreen> {
               title: Text("Settings"),
             ),
             ListTile(
-              leading: Icon(Icons.settings),
+              leading: Icon(Icons.help),
               title: Text("Help"),
             )
 
