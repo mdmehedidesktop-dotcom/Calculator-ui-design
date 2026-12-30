@@ -17,6 +17,10 @@ class _MainScreenState extends State<MainScreen> {
             ListTile(
               leading: Icon(Icons.settings),
               title: Text("Settings"),
+            ),
+            ListTile(
+              leading: Icon(Icons.settings),
+              title: Text("Settings"),
             )
 
           ],
