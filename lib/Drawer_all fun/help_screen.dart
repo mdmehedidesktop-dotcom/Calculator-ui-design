@@ -9,7 +9,7 @@ class HelpScreen extends StatefulWidget {
 class _HelpScreenState extends State<HelpScreen> {
   @override
   Widget build(BuildContext context) {
-    return Scaffold(appBar: AppBar(
+    return Scaffold(appBar: AppBar(backgroundColor: Color(0XFF000000),
       title: Text("Help Page"),
     ),);
   }
