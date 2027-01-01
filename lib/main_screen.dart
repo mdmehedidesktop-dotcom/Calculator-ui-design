@@ -23,7 +23,12 @@ class _MainScreenState extends State<MainScreen> {
               leading: Icon(Icons.help),
               title: Text("Help"),
               onTap: (){},
-            )
+            ),
+            ListTile(
+              leading: Icon(Icons.),
+              title: Text("History"),
+              onTap: (){},
+            ),
 
           ],
         )
