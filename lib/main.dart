@@ -1,4 +1,5 @@
 import 'package:calculator_ui/Drawer_all%20fun/help_screen.dart';
+import 'package:calculator_ui/history.dart';
 import 'package:calculator_ui/main_screen.dart';
 import 'package:flutter/material.dart';
 void main(){
@@ -10,7 +11,7 @@ class Myapp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(debugShowCheckedModeBanner: false,
-    home: HelpScreen(),
+    home: HistoryScreen(),
     );
   }
 }
