@@ -10,7 +10,7 @@ class _HistoryScreenState extends State<HistoryScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text("Your history"),),
+      appBar: AppBar(title: Text("Your history",style: TextStyle(),),),
     );
   }
 }
